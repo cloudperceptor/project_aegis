@@ -1,0 +1,8 @@
+{
+  "name": "Project Aegis",
+  "description": "AI-powered Safety and Sustainability Visual Inspector using Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
